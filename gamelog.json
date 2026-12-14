@@ -1,0 +1,200 @@
+{
+  "oldBase": "https://missionary-game-story-board.rediguana5.chatgpt.site/game-log-media/",
+  "entries": [
+    {
+      "date": "2026-12-12",
+      "en": { "title": "Take your save with you and find your way", "body": [
+        "You can now back up and transfer your progress. In public version 220, “Spielstand sichern oder übertragen” in the start menu opens the relevant controls. Export an existing save as a file or copyable text, then import it later. A preview appears before it is applied; only your confirmation replaces the existing save.",
+        "There are clearer hints while you explore, too. For nearby destinations, the route bar gives distance and direction with a “Gleich in der Nähe” hint. When no task is open, “Freier Spaziergang” invites you to explore. This makes it clearer whether you are following an assignment or simply walking through the neighbourhood.",
+        "At the edge of the playable neighbourhood, a message also asks you to return towards the centre. Save export, import and resuming play were checked in a software browser on the new build. Hardware-GPU and physical-phone approval, and evidence of stutter-free rendering, remain outstanding."] },
+      "de": { "title": "Spielstand mitnehmen und Wege finden", "body": [
+        "Dein Fortschritt lässt sich jetzt gezielt sichern und übertragen. In der öffentlichen Fassung 220 öffnet „Spielstand sichern oder übertragen“ im Startmenü die passenden Funktionen. Du kannst einen vorhandenen Spielstand als Datei oder Kopiertext exportieren und später wieder einlesen. Vor der Übernahme erscheint eine Vorschau; erst deine Bestätigung ersetzt den bisherigen Stand.",
+        "Auch unterwegs gibt es klarere Hinweise. Bei nahen Zielen nennt die Wegleiste Entfernung und Richtung mit „Gleich in der Nähe“. Ist gerade keine Aufgabe offen, lädt „Freier Spaziergang“ zum Erkunden ein. So bleibt sichtbar, ob du einem Auftrag folgst oder einfach durch das Viertel gehst.",
+        "Am Rand des spielbaren Viertels erscheint außerdem ein Hinweis, ins Zentrum zurückzukehren. Die neue Fassung wurde mit Spielstand-Export, Import und anschließendem Fortsetzen im Softwarebrowser geprüft. Eine Hardware-GPU- oder Telefonabnahme und ein Nachweis ruckelfreier Darstellung stehen weiterhin aus."] },
+      "credits": [],
+      "images": [
+        { "file": "spielstand-startmenue-v220-2026-12-12.png",
+          "alt": "Mission im Viertel start menu with solo and two-player options, the team-selection button and the expandable save-transfer section.",
+          "en": "Actual menu capture from confirmed public version 220. The expandable save-transfer section sits below the team-selection button. This image shows the interface, not a 3D gameplay view.",
+          "de": "Tatsächliche Menüaufnahme der bestätigten öffentlichen Fassung 220. Unter „Team auswählen“ liegt die aufklappbare Spielstand-Übertragung. Die Aufnahme zeigt die Bedienoberfläche, kein 3D-Spielbild." }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "en": { "title": "New paving on Johannisstraße", "body": [
+        "A continuous paved space has taken shape on Johannisstraße, north of Eichplatz. Shipped in version 216, the update joins the roadway and the edges along the façades with level grey paving. A flush stone band divides the surface. The change is also included in confirmed game version 217.",
+        "The connection widens towards Eichplatz while preserving the adjoining green space. Six previously open gaps where surfaces meet have also been closed in this section. The street surface, building edges and connection to the square now form a connected space in the model.",
+        "The update focuses on this street section. Widths, stone sizes and elevations remain approximations for the game. Other streets are checked separately; this step does not yet amount to a complete rebuild of every pavement in the city."] },
+      "de": { "title": "Neues Pflaster an der Johannisstraße", "body": [
+        "An der Johannisstraße nördlich des Eichplatzes ist ein zusammenhängender Pflasterraum entstanden. Die in Version 216 ausgelieferte Überarbeitung verbindet Fahrgasse und Fassadenrand mit höhengleichem grauem Pflaster. Ein bündiges Steinband gliedert die Fläche. Die Änderung ist auch im bestätigten Spielstand 217 enthalten.",
+        "Zum Eichplatz hin weitet sich der Anschluss auf; die angrenzende Grünfläche bleibt erhalten. In diesem Abschnitt wurden außerdem sechs zuvor offene Auflagelücken geschlossen. So gehören Straßenfläche, Gebäuderand und Platzanschluss im Modell räumlich zusammen.",
+        "Die Überarbeitung konzentriert sich auf diesen Straßenabschnitt. Breiten, Steinformate und Höhen bleiben spielerische Näherungen an Jena. Weitere Straßenräume werden jeweils gesondert geprüft; dieser Schritt bedeutet noch keine vollständige Überarbeitung aller Gehwege der Stadt."] },
+      "credits": ["osm"],
+      "images": []
+    },
+    {
+      "date": "2026-12-10",
+      "en": { "title": "A pause at the Christmas market", "body": [
+        "Between the stalls and lights, the Christmas market gains a small everyday scene. Confirmed version 181 adds a seasonal side mission involving adult market visitors near the mulled-wine stall. A conversation may reveal that someone has had a drink, with a short italic note making the situation clear.",
+        "Not every encounter unfolds the same way. A guest may suddenly feel sick, leaving the team’s clothing dirty. A brief bending motion suggests the incident without graphic imagery. You can then head to the public toilet by the Bismarck fountain or step away for a moment first. You retain control of your characters.",
+        "The new objective remains in the journal and as a marker in the game world. At the toilet, you can clean the clothing with water and paper and finish the side mission. If you postpone it or resume your save later, you can return to it. This small detour is separate from the first story assignment and awards no campaign points."] },
+      "de": { "title": "Eine Pause auf dem Weihnachtsmarkt", "body": [
+        "Zwischen Buden und Lichtern bekommt der Weihnachtsmarkt eine neue kleine Alltagsszene. Die bestätigte Version 181 ergänzt eine saisonale Nebenmission mit erwachsenen Marktgästen nahe dem Glühweinstand. Im Gespräch kann deutlich werden, dass jemand bereits etwas getrunken hat; ein kurzer kursiver Hinweis macht die Situation verständlich.",
+        "Nicht jede Begegnung verläuft gleich. Einem Gast kann plötzlich übel werden, wobei die Kleidung des Teams verschmutzt wird. Eine kurze Vorbeugebewegung deutet den Vorfall ohne grafische Darstellung an. Danach könnt ihr zum öffentlichen WC am Bismarckbrunnen weitergehen oder erst etwas Abstand nehmen. Ihr behaltet die Kontrolle über eure Figuren.",
+        "Das neue Ziel bleibt im Journal und als Markierung in der Spielwelt erhalten. Am WC lässt sich die Kleidung mit Wasser und Papier säubern und die Nebenmission abschließen. Wer die Aufgabe aufschiebt oder den Spielstand fortsetzt, kann später darauf zurückkommen. Der kleine Umweg ist unabhängig vom ersten Storyauftrag und vergibt keine Kampagnenpunkte."] },
+      "credits": [],
+      "images": []
+    },
+    {
+      "date": "2026-12-10",
+      "en": { "title": "A first assignment in the neighbourhood", "body": [
+        "Who do we approach, and what happens afterwards? Since version 52, a first short story thread has connected these steps. Sam asks your team to meet someone in the neighbourhood and find out whether it is a good time to talk. A visible objective guides the opening. This sequence is also included in the currently confirmed version 54.",
+        "The encounter does not require persuading anyone. A willingly continued conversation, a request to save no details, and a respectfully accepted refusal are all valid outcomes. Someone simply walking past or not yet having answered does not generate progress through repeated taps. Listening and accepting the answer matter.",
+        "You then return to Sam to reflect on the encounter. His next hint leads to Eli’s existing visitor assignment if it is still unfinished. Free exploration and side missions remain available. Older saves keep their existing progress without being credited with an encounter that never happened. This is the first connected section, not yet a complete main story."] },
+      "de": { "title": "Ein erster Auftrag im Viertel", "body": [
+        "Wen sprechen wir an, und was kommt danach? Seit Version 52 verbindet ein erster kurzer Storyfaden diese Schritte. Sam schickt euer Team los, jemanden im Viertel kennenzulernen und herauszufinden, ob ein Gespräch gerade passt. Ein sichtbarer Zielhinweis führt durch den Anfang. Dieser Ablauf ist auch in der aktuell bestätigten Version 54 enthalten.",
+        "Die Begegnung muss niemanden überzeugen. Ein freiwillig fortgesetztes Gespräch, der Wunsch, nichts zu speichern, und eine respektierte Absage sind gültige Ausgänge. Wer einfach vorbeigeht oder noch nicht geantwortet hat, erzeugt keinen Fortschritt durch wiederholtes Antippen. Entscheidend ist, zuzuhören und die Antwort anzunehmen.",
+        "Danach kehrt ihr zu Sam zurück und besprecht die Begegnung. Sein nächster Hinweis führt zu Elis bestehender Besucheraufgabe, sofern sie noch offen ist. Freies Erkunden und Nebenaufgaben bleiben möglich. Ältere Spielstände behalten ihren bisherigen Fortschritt, ohne dass ihnen nachträglich eine Begegnung zugeschrieben wird. Das ist der erste zusammenhängende Abschnitt, noch keine vollständige Hauptgeschichte."] },
+      "credits": ["osm", "dem", "polyhaven"],
+      "images": [
+        { "file": "erster-auftrag-v52-briefing.png", "alt": "Stylized game view: Sam faces the two missionaries; his assignment asks them to meet someone and return afterwards.",
+          "en": "Sam’s briefing from version 52. A staged capture from the actual CPU game renderer with editorial framing; the dialogue quote sits outside the scene. Sam asks: “Meet someone in the neighbourhood today. Find out whether it is a good time to talk. Then come back to me.”",
+          "de": "Sams Briefing aus Version 52. Inszenierte Aufnahme des tatsächlichen CPU-Spielrenderers mit redaktionellem Rahmen; das Spielzitat steht außerhalb der Szene." },
+        { "file": "erster-auftrag-v52-begegnung.png", "alt": "Two missionaries and a passer-by on a path. The passer-by needs to catch a tram and has no time today.",
+          "en": "A refusal counts too: “I need to catch the tram. Today really doesn’t work.” Actual game dialogue and a staged CPU scene from v52.",
+          "de": "Auch eine Absage zählt: „Ich muss zur Bahn. Heute klappt das wirklich nicht.“ Tatsächliche Spielrede und inszenierte CPU-Szene aus v52." },
+        { "file": "erster-auftrag-v52-rueckblick.png", "alt": "The missionaries are back with Sam; his reflection says the refusal was respected and counts as a real encounter.",
+          "en": "Back with Sam: “The person didn’t want to talk today, and you accepted that. That is a real encounter too.” The following hint connects the new opening to Eli’s existing assignment.",
+          "de": "Zurück bei Sam, mit leicht verändertem Blickwinkel. Der anschließende Hinweis verknüpft den neuen Anfang mit Elis vorhandener Aufgabe." }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "en": { "title": "Windows, plinths and clearer façades", "body": [
+        "Jena’s buildings are gaining more recognizable details as you walk through the city. The cityscape update in versions 45 and 46 adds plinths, window frames and visual entrance details to the shared façades. Windows and ground floors now stand out more clearly from the walls.",
+        "Green spaces show a finer surface texture. A slightly revised daytime palette and more even haze across façades change the overall appearance. A visible gap in a distant building front on Lutherstraße has also been closed. The familiar routes and missions remain part of the same Jena world.",
+        "The comparison uses the shipped CPU game renderer with an identical camera and matching daylight settings. The city remains a stylized work in progress. These images do not establish GPU performance or smoothness on a physical phone."] },
+      "de": { "title": "Fenster, Sockel und klarere Fassaden", "body": [
+        "Beim Spaziergang durch Jena bekommen die Häuser mehr erkennbare Details. Der Stadtbild-Durchlauf der Versionen 45 und 46 ergänzt Sockel, Fensterrahmen und gestaltete Eingänge an den gemeinsamen Fassaden. So heben sich Fenster und Erdgeschosse deutlicher von den Wandflächen ab.",
+        "Grünflächen zeigen eine feinere Oberflächenstruktur. Eine leicht veränderte Tagespalette und gleichmäßigerer Dunst über den Fassaden verändern den Gesamteindruck. Außerdem ist ein sichtbarer Ausschnitt in einer entfernten Häuserfront an der Lutherstraße geschlossen. Die vertrauten Wege und Aufgaben gehören weiterhin zu derselben Jena-Welt.",
+        "Der Vergleich zeigt den ausgelieferten CPU-Spielrenderer mit identischer Kamera und denselben Tageslicht-Einstellungen. Die Stadt bleibt ein stilisierter Entwicklungsstand. Aus diesen Bildern lassen sich keine Aussagen über GPU-Leistung oder die Flüssigkeit auf einem echten Telefon ableiten."] },
+      "credits": ["osm", "polyhaven"],
+      "images": [
+        { "file": "fassaden-v44-v46-cpu-2026-12-09.png", "alt": "Matching street views: version 44 on the left, version 46 on the right with finer grass, darker windows and a clearer plinth.",
+          "en": "Left: v44; right: v46. A staged comparison using the shipped CPU rendering versions. Camera, framing and daylight setting are identical; moving characters are omitted to show the façades.",
+          "de": "Links v44, rechts v46: inszenierter Vergleich aus den ausgelieferten CPU-Renderfassungen. Gleiche Kamera, gleicher Ausschnitt und gleiche Tageslicht-Einstellung." }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "en": { "title": "More detail for the neighbourhood", "body": [
+        "The neighbourhood is taking on more detail. Revised paving connections join public paths, while modelled curbs give them a visible edge. New plaster and grass textures add surface detail to buildings and ground. The comparison images show concrete changes, as well as remaining gaps at some ground transitions.",
+        "The game characters have also been refined in Blender, with more defined faces and hands. The revised model is integrated into the new rendering path for nearby characters. The detail image shows the actual Blender model, not gameplay footage. Characters and animation remain a work in progress.",
+        "Babylon.js is now integrated as the main renderer within the existing game. It uses the same Jena world, characters and camera, while the existing game keeps control of missions, input and saves. On supported devices, this path uses surface materials with additional lighting and texture information, along with animated character models. The compatible renderer remains available if it is not ready or fails.",
+        "The city images here explicitly show the compatible CPU renderer. Visual approval of the new GPU output and testing on a physical iPhone are still pending. We are showing the changes we can verify and continuing work on the remaining rendering and performance questions."] },
+      "de": { "title": "Mehr Kontur für das Viertel", "body": [
+        "Das Viertel bekommt mehr Kontur. Überarbeitete Pflasteranschlüsse verbinden öffentliche Wege; modellierte Bordsteine geben ihnen eine sichtbare Kante. Neue Putz- und Grastexturen bringen mehr Struktur in Häuser und Boden. Die Vergleichsbilder zeigen konkrete Änderungen, aber auch noch sichtbare Lücken an einzelnen Bodenübergängen.",
+        "Auch die Spielfiguren wurden in Blender weiter ausgearbeitet: Gesicht und Hände bekommen eine genauere Form. Das überarbeitete Modell ist in den neuen Darstellungspfad für nahe Figuren eingebunden. Die Detailansicht zeigt das echte Blender-Modell, keine Spielaufnahme. Figuren und Animationen bleiben ein Entwicklungsstand.",
+        "Babylon.js ist jetzt als Hauptdarstellung in das bestehende Spiel eingebunden. Der Renderer übernimmt dieselbe Jena-Welt, Figuren und Kamera; Missionen, Steuerung und Speicherstände bleiben beim bisherigen Spiel. Auf geeigneten Geräten nutzt dieser Weg Oberflächenmaterialien mit zusätzlichen Licht- und Strukturinformationen sowie animierte Figurenmodelle. Wenn er nicht bereit ist oder ausfällt, bleibt die kompatible Darstellung verfügbar.",
+        "Unsere Stadtbilder zeigen hier ausdrücklich die kompatible CPU-Darstellung. Eine sichtbare Abnahme des neuen GPU-Bildes und ein Test auf einem echten iPhone stehen noch aus. Wir zeigen deshalb die tatsächlich überprüfbaren Änderungen und arbeiten an den verbleibenden Darstellungs- und Leistungsfragen weiter."] },
+      "credits": ["osm"],
+      "images": [
+        { "file": "path-final-combined-2026-12-09.png", "alt": "Two street scenes with matched cameras: earlier state on the left, revised paving, curbs and textures on the right.",
+          "en": "Before and after in the game’s compatible CPU renderer. This image explicitly does not show the new GPU renderer.",
+          "de": "Vorher und nachher im kompatiblen CPU-Spielrenderer. Diese Aufnahme zeigt ausdrücklich nicht den neuen GPU-Renderer." },
+        { "file": "character-face-v2-2026-12-09.png", "alt": "Close-up of the refined Blender face with shaped nose, lips, ears, eyes and dark hair.",
+          "en": "A close-up of the actual character model being refined in Blender. A model view, not a capture of running gameplay.",
+          "de": "Detail des tatsächlich bearbeiteten Figurenmodells in Blender. Modellansicht, keine Aufnahme aus dem laufenden Spiel." }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "en": { "title": "One city for every mission", "body": [
+        "Version 39 is live. Walking with your companion, meeting people and taking on small tasks should feel like one continuous trip through the city. Mission contacts and objectives now share the same Jena world as the meetinghouse, market and traffic. The mission journal opens your overview without sending you to another map.",
+        "The streets are changing too. A new Blender-built car has a shaped body, windows, wheels and lights. The zebra crossing at Carl-Zeiß-Platz was already present; the mapped crossing on Westbahnhofstraße that was previously hidden is now visible again. Two dashed pedestrian crossings have been added at the two existing signal-controlled junctions.",
+        "A first city-life pilot brings a family with a playing child onto suitable public paths during the day. A person walking a dog can appear too. These small groups stay together. Short, friendly conversations with the adults can end at any time, after which the group continues its walk.",
+        "The city is still a stylized work in progress. Characters, materials and movement will continue to develop. This step connects the routes and missions and adds more visible everyday life to the neighbourhood."] },
+      "de": { "title": "Eine Stadt für alle Missionen", "body": [
+        "Version 39 ist live. Mit deinem Companion unterwegs sein, Menschen treffen und kleine Aufgaben übernehmen: Das soll sich wie ein zusammenhängender Stadtspaziergang anfühlen. Die Missionskontakte und Ziele liegen deshalb jetzt in derselben Jena-Welt wie Gemeindehaus, Markt und Straßenverkehr. „Aufträge“ öffnet eure Übersicht, ohne euch auf eine andere Karte zu versetzen.",
+        "Auch auf der Straße verändert sich etwas. Ein neues, in Blender gebautes Auto hat eine geformte Karosserie, Fenster, Räder und Lampen. Der Zebrastreifen am Carl-Zeiß-Platz war bereits vorhanden; der zuvor ausgeblendete kartierte Zebrastreifen an der Westbahnhofstraße ist jetzt wieder sichtbar. An den beiden bestehenden Ampelknoten kommen zwei gestrichelt markierte Fußgängerfurten hinzu.",
+        "Ein erster Stadtleben-Pilot bringt tagsüber eine Familie mit spielendem Kind auf passende öffentliche Wege. Auch eine Person mit Hund ist unterwegs. Die kleinen Gruppen bleiben zusammen. Kurze freundliche Gespräche mit den Erwachsenen lassen sich jederzeit beenden; anschließend geht der gemeinsame Spaziergang weiter.",
+        "Das Stadtbild bleibt ein stilisierter Entwicklungsstand. An Figuren, Materialien und Bewegungen arbeiten wir weiter. Dieser Schritt verbindet vor allem die Wege und Aufgaben miteinander und gibt dem Viertel mehr sichtbares Alltagsleben."] },
+      "credits": ["osm"],
+      "images": [
+        { "file": "traffic-native-3113206480-2026-12-09.png", "alt": "A white zebra crossing spans Westbahnhofstraße; a red car using the new Blender model stands nearby.",
+          "en": "Westbahnhofstraße: the restored mapped zebra crossing and new Blender car in the actual game renderer.",
+          "de": "Westbahnhofstraße: Der wiederhergestellte kartierte Zebrastreifen und das neue Blender-Auto im tatsächlichen Spielrenderer." },
+        { "file": "city-life-family-2026-12-09.png", "alt": "The same Jena scene side by side: without the family group on the left, with two adults and a child on the right.",
+          "en": "The same Jena scene and camera: without the city-life pilot on the left, with the new family group on the right.",
+          "de": "Dieselbe Jena-Szene und Kamera: links ohne Stadtleben-Pilot, rechts mit der neuen Familiengruppe." }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "en": { "title": "One thumb to find your way", "body": [
+        "In mobile fullscreen, the joystick sits right in the play area. Move in any direction and lift your thumb to stop. During a conversation, tap the line you want to say.",
+        "Update 36 pulls the camera in when a wall is close and checks the far end of its movement. The four Elders also have more distinct hairstyles, from a quiff and side part to waves and a close crop."] },
+      "de": { "title": "Ein Daumen für den Weg", "body": [
+        "Im Handy-Vollbild sitzt der Joystick direkt im Spielfeld. Du kannst in jede Richtung laufen. Wenn du den Finger loslässt, stoppt die Figur. Im Gespräch tippst du direkt auf den Antworttext.",
+        "Mit Version 36 bekommt die Kamera an engen Hauswänden weniger Abstand und prüft auch den äußersten Punkt ihrer Bewegung. Die vier Elders haben außerdem eigene Frisuren mit Tolle, Seitenscheitel, Wellen und kurzem Schnitt."] },
+      "credits": ["osm"],
+      "images": [
+        { "file": "companions-market-v35.png", "alt": "Two missionaries in white shirts stand on the cobbled market square in front of Jena’s town hall.",
+          "en": "The companions outside the town hall. Captured in the version 35 game renderer with fixed daylight.",
+          "de": "Die Companions vor dem Rathaus. Aufnahme aus dem Spielrenderer von Version 35 bei festgesetztem Tageslicht." }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "en": { "title": "A hand from the clouds", "body": [
+        "A moment by the road, a car gets too close — and suddenly a giant cartoon hand reaches down from the clouds. This little surprise can now appear after contact with a vehicle. The hand accompanies the return to a safe place beside the road, then disappears again.",
+        "After a short recovery, you can carry on with the same team. Your mission progress is kept. The effect is labelled as a fictional cartoon moment and alternates with the ordinary recovery."] },
+      "de": { "title": "Eine Hand aus den Wolken", "body": [
+        "Ein kurzer Moment an der Straße, ein Auto kommt zu nahe – und plötzlich greift eine riesige Cartoon-Hand aus den Wolken ins Geschehen ein. Diese kleine Überraschung kann jetzt bei einem Fahrzeugkontakt auftauchen. Die Hand begleitet die Rückkehr auf eine sichere Gehfläche, dann verschwindet sie wieder.",
+        "Nach einer kurzen Erholung geht es mit demselben Team weiter. Der bisherige Missionsfortschritt bleibt erhalten. Der Effekt ist als erfundener Cartoon-Moment gekennzeichnet und wechselt sich mit der gewöhnlichen Erholung ab."] },
+      "credits": ["osm"],
+      "images": [
+        { "file": "cartoon-rescue-v31.png", "alt": "A large hand reaches from a ring of clouds toward a missionary beside a car.",
+          "en": "The cartoon hand during a triggered vehicle collision. Captured directly from the game renderer in version 31, with the time fixed at midday.",
+          "de": "Die Cartoon-Hand während eines ausgelösten Fahrzeugkontakts. Aufnahme direkt aus dem Spielrenderer von Version 31, bei festgesetzter Mittagszeit." },
+        { "file": "safe-sidewalk-v31.png", "alt": "Two missionaries stand side by side beside the road after the recovery.",
+          "en": "After recovery, both characters are back on a safe walking surface. The camera faces the same direction as in the first image.",
+          "de": "Nach der Erholung stehen beide Figuren wieder auf einer sicheren Gehfläche. Dieselbe Kamerarichtung wie im ersten Bild." }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "en": { "title": "Choose your team and meet again", "body": [
+        "Who will walk through Jena with you? The team menu now shows all four characters in larger, full-body 3D previews. Hairstyles, shirts, and backpacks are easier to tell apart. The characters you choose use the same models out in the city.",
+        "A street conversation can lead somewhere, too. After a first meeting about hope, you can agree to meet again. The in-game planner marks the spot. When you get there, the same person picks up the conversation where you left off. Whether you arrange a second meeting and how you handle it are up to you."] },
+      "de": { "title": "Dein Team, ein Wiedersehen", "body": [
+        "Wer läuft mit dir durch Jena? Bei der Teamwahl siehst du jetzt alle vier Figuren als größere 3D-Vorschauen von Kopf bis Fuß. Frisuren, Hemden und Rucksäcke unterscheiden sich deutlicher. Die ausgewählten Modelle begleiten dich auch ins Spiel.",
+        "Auch ein Gespräch auf der Straße kann weitergehen. Nach einem ersten Treffen zum Thema Hoffnung könnt ihr ein zweites Treffen vereinbaren. Im Spiel markiert der Planer den Treffpunkt. Dort triffst du dieselbe Person wieder, und das Gespräch knüpft an eure erste Begegnung an. Ob ihr einen weiteren Termin vereinbart und wie ihr das Gespräch gestaltet, bleibt euch überlassen."] },
+      "credits": ["osm"],
+      "images": [
+        { "file": "team-selection-v29.png", "alt": "Four stylized missionaries in light shirts with different hairstyles and ties.",
+          "en": "The four 3D models from the team menu, shown side by side.", "de": "Die vier 3D-Modelle aus der Teamwahl, nebeneinander angeordnet." },
+        { "file": "companions-on-the-way-v29.png", "alt": "Two missionaries stand outside the meetinghouse as a pedestrian approaches.",
+          "en": "Two of the selectable characters outside the meetinghouse at Carl-Zeiß-Platz.", "de": "Zwei ausgewählte Figuren am Gemeindehaus am Carl-Zeiß-Platz." }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "en": { "title": "Jena by day and night", "body": [
+        "You can now walk from the meetinghouse at Carl-Zeiß-Platz to the market square in one continuous 3D city. From the square, you can look across the cobblestones toward the historic town hall. Come back in the evening and you’ll see the streetlights glowing in the same spot. The lights follow the sun’s position in Jena.",
+        "There’s something new at the tram stop, too. At Ernst-Abbe-Platz, the display shows the next three scheduled departures, with the line, destination, and time for each. The trams follow the VMT timetable. When the doors open, the missionaries can hop on and ride for a few stops."] },
+      "de": { "title": "Jena bei Tag und Nacht", "body": [
+        "Vom Gemeindehaus am Carl-Zeiß-Platz bis zum Markt kann man jetzt durch dieselbe 3D-Stadt laufen. Auf dem Marktplatz schaut man über das Pflaster zum historischen Rathaus. Wer abends zurückkommt, sieht an der gleichen Stelle die Straßenlaternen leuchten. Wann sie im Spiel angehen, richtet sich nach dem Sonnenstand in Jena.",
+        "Auch an der Haltestelle gibt es etwas zu entdecken. Am Ernst-Abbe-Platz stehen die nächsten drei planmäßigen Abfahrten mit Linie, Ziel und Uhrzeit direkt auf der Anzeige. Die Straßenbahnen fahren nach dem VMT-Sollfahrplan. Wenn die Türen offen sind, kann das Missionarspaar einsteigen und ein Stück mitfahren."] },
+      "credits": ["osm", "vmt"],
+      "images": [
+        { "file": "GameLog01_1_Marktplatz_Tag.png", "alt": "Two missionaries on the cobbled market square in front of the town hall and its clock tower.",
+          "en": "Midday on Jena’s market square, looking toward the town hall.", "de": "Mittags auf dem Jenaer Marktplatz mit Blick aufs Rathaus." },
+        { "file": "GameLog01_2_Marktplatz_Nacht.png", "alt": "Two missionaries in the dark square; warm streetlights light the area in front of the town hall.",
+          "en": "The same view at 8 p.m., with the streetlights on.", "de": "Derselbe Blick um 20 Uhr. Die Straßenlaternen sind an." },
+        { "file": "GameLog01_3_Ernst_Abbe_Platz.png", "alt": "A display at the tram stop lists lines 2 and 5 with destinations and departure times.",
+          "en": "The board at Ernst-Abbe-Platz shows the next three scheduled departures.", "de": "Die Anzeige am Ernst-Abbe-Platz zeigt die nächsten drei Sollabfahrten." }
+      ]
+    }
+  ]
+}
